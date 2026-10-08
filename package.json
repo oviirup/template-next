@@ -21,7 +21,7 @@
     "baseui": "npm:@base-ui/react@^1.8.0",
     "cn": "^0.4.0",
     "cva": "^1.0.0-beta.12",
-    "next": "^16.3.6",
+    "next": "^16.4.0",
     "next-themes": "^0.4.6",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
@@ -29,10 +29,10 @@
     "zod": "^4.6.5"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.14",
+    "@biomejs/biome": "^2.5.15",
     "@tailwindcss/postcss": "^4.3.3",
     "@types/bun": "^1.4.2",
-    "@types/node": "^26.6.3",
+    "@types/node": "^26.6.4",
     "@types/react": "^19.3.0",
     "babel-plugin-react-compiler": "^1.0.0",
     "rimraf": "^6.1.3",
