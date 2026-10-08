@@ -5,7 +5,9 @@ const config: NextConfig = {
   reactCompiler: true,
   typescript: { ignoreBuildErrors: true },
   images: { qualities: [100, 95, 90, 80, 85] },
-  allowedDevOrigins: ["192.168.1.*"],
+  experimental: {
+    turbopackRustReactCompiler: true,
+  },
   headers: () => [
     {
       source: "/(.*)",
@@ -19,6 +21,14 @@ const config: NextConfig = {
       ],
     },
   ],
+  turbopack: {
+    rules: {
+      "*.css": {
+        loaders: ["@tailwindcss/turbopack"],
+        as: "*.css",
+      },
+    },
+  },
 };
 
 export default withCn(config, {
