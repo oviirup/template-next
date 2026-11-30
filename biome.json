@@ -7,7 +7,7 @@
   },
   "files": {
     "ignoreUnknown": true,
-    "includes": ["**/*", "!*.min.*", "!public/**/*"]
+    "includes": ["**/*", "!*.min.*", "!public"]
   },
   "formatter": {
     "useEditorconfig": true,
@@ -34,10 +34,13 @@
         }
       },
       "nursery": {
-        "useSortedClasses": {
+        "useTailwindSortedClasses": {
           "fix": "safe",
-          "level": "info",
-          "options": { "functions": ["cva", "tv", "cn", "clsx"] }
+          "level": "info"
+        },
+        "useTailwindShorthandClasses": {
+          "fix": "safe",
+          "level": "info"
         }
       },
       "style": {
@@ -61,6 +64,17 @@
     "parser": {
       "tailwindDirectives": true,
       "cssModules": true
+    }
+  },
+  "tailwind": {
+    "stylesheet": "./src/styles/globals.css",
+    "mergeFunctions": ["clsx", "cn", "tw"],
+    "variantFunctions": ["cva", "tv"]
+  },
+  "javascript": {
+    "formatter": {
+      "quoteProperties": "preserve",
+      "quoteStyle": "double"
     }
   },
   "assist": {
