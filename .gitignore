@@ -13,10 +13,14 @@ out
 *-debug.log*
 *-error.log*
 
+# temporary files
+*.temp*
+*.tmp*
+
 # local env files
 .env*
 !.env.example
 
-# miscellaneous
+# typescript
 *.tsbuildinfo
 next-env.d.ts
