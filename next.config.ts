@@ -1,4 +1,3 @@
-import { withCn } from "cn/next";
 import { NextConfig } from "next";
 
 const config: NextConfig = {
@@ -31,8 +30,4 @@ const config: NextConfig = {
   },
 };
 
-export default withCn(config, {
-  config: "cn.config.js",
-  content: ["src/{apps,components}/**/*.{ts,tsx}"],
-  out: "cn.tables.js",
-});
+export default config

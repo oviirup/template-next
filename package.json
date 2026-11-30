@@ -8,7 +8,7 @@
   },
   "scripts": {
     "build": "next build",
-    "clean": "rimraf -g .next .turbo out cn.tables.js '*.tsbuildinfo'",
+    "clean": "rimraf -g .next .turbo out '*.tsbuildinfo'",
     "dev": "next dev",
     "format": "biome format --write",
     "lint": "biome lint",

@@ -1,15 +1,27 @@
-import { isFunction } from "@oviirup/utils/guards";
-import { createCn } from "cn/engine";
-import { cva as cvaBase, VariantProps } from "cva";
 import { SITE } from "@/config/app";
-import { Func } from "@/types";
-import { default as cnTables } from "../../cn.tables";
+import { isFunction } from "@oviirup/utils/guards";
+import { createCn} from "cn/config";
+import { VariantProps } from "cva";
+import { cva as baseCva } from "cva";
+import {classGroups } from 'twextras/cn.config'
 
-export const cn = createCn(cnTables);
+export {clsx} from 'cn'
 
-export const cva = cvaBase;
+export const cn = createCn({
+  extend: {
+    classGroups: classGroups
+  }
+})
+
+/**
+ * Custom cva function that wraps the base cva function
+ *
+ * @param config The cva configuration
+ * @returns The cva function
+ */
+export const cva: typeof baseCva = baseCva;
 export namespace cva {
-  export type Props<T extends Func> = VariantProps<T>;
+  export type Props<T extends (...args: any[]) => any> = VariantProps<T>;
 }
 
 /**

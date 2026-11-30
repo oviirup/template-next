@@ -19,5 +19,4 @@ out
 
 # miscellaneous
 *.tsbuildinfo
-cn.tables.js
 next-env.d.ts
