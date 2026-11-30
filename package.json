@@ -30,7 +30,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.5.15",
-    "@tailwindcss/turbopack": "^4.3.3",
+    "@tailwindcss/postcss": "^4.3.5",
     "@types/bun": "^1.4.2",
     "@types/node": "^26.6.4",
     "@types/react": "^19.3.0",
